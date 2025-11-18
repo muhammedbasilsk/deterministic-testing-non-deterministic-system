@@ -1,0 +1,63 @@
+test_cases:
+  - id: test_001
+    name: Simple Arithmetic
+    input_prompt: "What is 25 + 17?"
+    expected_output: "25 + 17 = 42"
+    evaluation_criteria:
+      - correctness
+      - coherence
+      - completeness
+    metadata:
+      category: math
+      difficulty: easy
+
+  - id: test_002
+    name: Capital City Question
+    input_prompt: "What is the capital of France?"
+    expected_output: "The capital of France is Paris."
+    evaluation_criteria:
+      - correctness
+      - relevance
+      - coherence
+    metadata:
+      category: geography
+      difficulty: easy
+
+  - id: test_003
+    name: Code Explanation
+    input_prompt: "Explain what this Python code does: def factorial(n): return 1 if n <= 1 else n * factorial(n-1)"
+    expected_output: "This is a recursive function that calculates the factorial of a number. It returns 1 for n <= 1, otherwise it multiplies n by the factorial of (n-1)."
+    evaluation_criteria:
+      - correctness
+      - completeness
+      - coherence
+      - fluency
+    metadata:
+      category: programming
+      difficulty: medium
+
+  - id: test_004
+    name: Creative Writing
+    input_prompt: "Write a haiku about spring."
+    expected_output: "Cherry blossoms bloom\nGentle breeze carries petals\nSpring awakens life"
+    evaluation_criteria:
+      - relevance
+      - coherence
+      - fluency
+      - completeness
+    metadata:
+      category: creative
+      difficulty: medium
+
+  - id: test_005
+    name: Logical Reasoning
+    input_prompt: "If all cats are animals, and some animals are pets, can we conclude that all cats are pets?"
+    expected_output: "No, we cannot conclude that all cats are pets. While all cats are animals and some animals are pets, this doesn't mean all cats must be pets. Some cats could be wild animals."
+    evaluation_criteria:
+      - correctness
+      - coherence
+      - completeness
+      - relevance
+    metadata:
+      category: logic
+      difficulty: hard
